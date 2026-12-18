@@ -483,6 +483,7 @@ La diferencia entre `0.0.0.0` y `127.0.0.1` es *quién* puede llamar a la puerta
 > 🚀 **Extra con un compañero:** averiguad vuestra IP (`ipconfig` en Windows, `ip addr` en Linux) y pedid a un compañero que abra `http://VUESTRA_IP:8080` y `http://VUESTRA_IP:8081`. ¿Cuál le funciona?
 >
 > ✍️ **Resultado (si el firewall de Windows lo bloquea, decidlo también):**
+No bloquea
 
 ### Lab 6 · Modo `host`: sin burbuja (8 min)
 
